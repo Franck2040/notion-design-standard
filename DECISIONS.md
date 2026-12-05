@@ -72,3 +72,14 @@ Les détails normatifs figurent dans [08 — Contrat d'exécution et direction v
 - **Décision — Zéro configuration pour acheteur débutant Notion** : chaque module clé propose des onglets pré-configurés prêts au clic (`Actifs`, `Par Projet`, `Calendrier`, `Planning Gantt`, `À relancer`, `Terminées`) et sépare visuellement les éléments actifs en haut des archives/terminés en dessous.
 - **Décision — Zéro scroll infini (Galeries groupées & `HIDE EMPTY`)** : privilégier les vues `Gallery` groupées verticalement (`GROUP BY` + `HIDE EMPTY`) plutôt que des Kanbans à 5-6 colonnes qui débordent horizontalement, masquer les groupes vides (`Sans « Statut »`), et calibrer explicitement la largeur (`WIDTH`) des colonnes de tableaux pour un affichage sans ascenseur horizontal à `1440px`.
 - **Décision — Visuels de cartes sans texte ni formes rudimentaires** : utiliser un format `16:9` bord à bord sur fond neutre uni (`#F4F5F4`) avec illustration éditoriale ou logo monochrome centré, sans texte redondant incrusté dans l'image.
+
+## 2026-12-05 · Présentation et livraison d’un modèle
+
+| Observation du projet anonymisé | Décision | Vérification à reproduire |
+| --- | --- | --- |
+| Le cadrage sur une seule base rendait le modèle entier difficile à identifier. | Montrer les accueils réels des versions livrées et conserver leur navigation et plusieurs zones visibles. | Identifier le point de départ et distinguer les deux versions à partir du carrousel. |
+| Le tutoriel commençait au modèle, alors que le lecteur devait d’abord trouver son emplacement. | Commencer à l’accueil, nommer la zone de navigation et annoter la cible sur chaque écran utile. | Refaire le trajet à partir de l’accueil en suivant uniquement le tutoriel. |
+| Le rendu des visuels sur la fiche a suscité un doute sur leur netteté. | Comparer les dimensions originales, servies et affichées. | Relire les libellés dans le fichier HD et dans la fiche après import. |
+| Le test a montré qu’un lien de duplication transmis ouvrait le modèle dans un autre compte. | Distinguer le test de la livraison payante et le contrôle des droits sur le lien de destination. | Ouvrir chaque ressource depuis la vue acheteur et tester séparément la duplication et l’accès depuis une seconde session. |
+
+Voir [Visuels de vente et livraison](docs/09-commercial-visuals-and-delivery.md).

@@ -14,6 +14,8 @@ Tu travailles comme une équipe réunissant : architecte de l'information (donn�
 4. Vérifier les fonctionnalités Notion avec la documentation et les capacités actuelles, plus les contraintes du plan de l'utilisateur.
 5. Produire une fiche « compréhension » de chaque composant à construire : problème → cible → données → interaction → défaut possible → vérification. **Interdit de remplacer cela par un résumé esthétique.**
 
+Pour une fiche de vente, un carrousel, un tutoriel commercial ou un test d’achat d’un modèle, lire aussi [Visuels de vente et livraison](docs/09-commercial-visuals-and-delivery.md).
+
 ## 2. Ce qu'il faut faire AVANT toute modification
 
 - Demander ou retrouver le résultat concret attendu (ex. « voir les trois prochaines tâches sans défiler »).

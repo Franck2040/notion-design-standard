@@ -19,6 +19,7 @@ Lire les documents dans l'ordre, **sans remplacer les démonstrations par un ré
 | 7 | [06 — Qualité & recette](docs/06-acceptance-tests.md) | Checklist mesurable, tests de non-régression, performances, accessibilité |
 | 8 | [07 — Éthique, licence & vente](docs/07-commercialization.md) | Copie autorisée ou non, confidentialité, version commerciale, documentation |
 | 8 bis | [08 — Exécution, preuves et direction visuelle](docs/08-agent-execution-and-visual-direction.md) | Faisabilité avant promesse, preuve d'exécution, icônes natives, palette non limitée au bleu, erreurs à éviter |
+| 8 ter | [09 — Visuels de vente et livraison](docs/09-commercial-visuals-and-delivery.md) | Captures natives, tutoriels, netteté et tests du parcours d’achat |
 | 9 | [Exemple guidé : du chaos au cockpit](examples/chaos-to-cockpit.md) | Cas pratique complet : besoins → schéma → interface → migration → validation |
 | 10 | [Décisions et changements](DECISIONS.md) | Historique des hypothèses, décisions acceptées et questions ouvertes |
 
