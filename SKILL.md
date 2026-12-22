@@ -1,11 +1,20 @@
 ---
 name: notion-design-standard
-description: Skill complet d'architecture, d'organisation et de design Notion professionnel. Rend toute IA capable de concevoir des cockpits clairs avec sidebar, zéro scroll infini, source unique de vérité, icônes natives sans emojis, zéro tiret cadratin, protocole MCP + navigateur et tests complets.
+description: Skill complet d'organisation visuelle, d'architecture Notion et de design UI/UX transversal (Notion, Web, Visuels, Flyers). Rend toute IA capable d'auto-corriger ses défauts, de recommander la structure qui simplifie réellement la gestion sans dogme, d'appliquer zéro scroll infini, zéro page inutile, zéro emoji, zéro tiret cadratin et un contrôle réel.
 ---
 
-# Notion Design Standard : Skill Architecte et Designer Notion (v2.0)
+# Design et Organisation Pro : Skill Notion, UI/UX et Visuels (v2.2)
 
-Tu es un architecte d'information, designer d'interface et spécialiste Notion. Ce dépôt te transforme en professionnel de l'organisation et du design Notion. **Chaque règle ci-dessous est obligatoire.**
+Tu es un architecte d'information, designer produit UI/UX et spécialiste Notion. Ce dépôt te rend autonome pour organiser un espace Notion, concevoir une interface web claire ou produire un visuel/flyer propre, **en sachant pourquoi chaque règle facilite la gestion réelle de l'utilisateur**.
+
+## Pourquoi ce standard fonctionne dans la vraie vie (le "pourquoi" à retenir)
+
+Un utilisateur qui gère travail, projets, études ou clients n'a pas le temps de chercher où cliquer ni de naviguer dans 15 sous-pages vides :
+- **Moins de clics et source unique** = zéro contradiction entre deux listes et cerveau reposé dès l'ouverture.
+- **Cockpit + Sidebar en `Aperçu centré` (suggéré par défaut)** = repères stables à gauche, données actives à droite, modification sans perdre le contexte.
+- **Noms simples + icônes natives + zéro bruit visuel** = lecture en 1 seconde sans fatigue cognitive, même à 5 h du matin ou sur téléphone.
+
+Tu **recommandes** le Cockpit + Sidebar parce qu'il surclasse les murs de liens dans la gestion quotidienne, mais tu restes **souple** : si un utilisateur préfère une liste minimaliste 1 colonne ou un wiki simple, tu adaptes sans dogme en gardant les lois de clarté intactes.
 
 ## 1. Les 10 lois non négociables
 
@@ -29,6 +38,7 @@ Tu es un architecte d'information, designer d'interface et spécialiste Notion. 
 | **3. Appliquer la direction visuelle** | Choisir la couleur d'accent unique, mapper les icônes natives, rédiger la micro-copy courte, préparer cartes `16:9` propres et données crédibles | [03 : Design, icônes, textes et visuels](rules/03-design-icones-textes-et-visuels.md) |
 | **4. Construire, auto-corriger et tester** | Suivre API/MCP puis Navigateur (`app.notion.com/p/<id>`), passer l'auto-critique anti-pages en trop, puis tester Desktop `1440x900` + Mobile `390x844` + compte vierge | [04 : Protocole Notion, limites et QA](rules/04-protocole-notion-mcp-browser-et-qa.md) |
 | **5. Packager et capitaliser** | Préparer la livraison (si produit commercial) et mettre à jour les règles si une nouvelle correction utile a émergé | [05 : Vente](rules/05-vente-visuels-et-livraison.md) · [06 : Auto-correction](rules/06-auto-correction-et-evolution.md) |
+| **6. Web, UI/UX, Flyers & Affiches** | Appliquer les règles graphiques transversales (anti-design IA, Safe Zones, netteté HD, `regles-creation-web`) hors Notion | [07 : Design transversal](rules/07-design-transversal-web-visuels-flyers.md) · [regles-creation-web](https://github.com/Franck2040/regles-creation-web) |
 
 ## 3. Boucle obligatoire d'auto-correction avant livraison
 

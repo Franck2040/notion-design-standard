@@ -119,6 +119,27 @@
       "title": "Apprentissage continu sans donnee privee",
       "rule": "Apres toute correction utilisateur recurrente, generaliser la correction partout et proposer l ajout de la regle dans le standard public sans information privee.",
       "canonical": "rules/06-auto-correction-et-evolution.md"
+    },
+    {
+      "id": "RGL-018",
+      "scope": "transversal",
+      "title": "Anti design IA generique et coherence logique",
+      "rule": "Logique exacte avant style, zero pastille arrondie avec point colore + texte, zero palette arc-en-ciel ni neons gratuits, palette adaptee au projet.",
+      "canonical": "rules/07-design-transversal-web-visuels-flyers.md"
+    },
+    {
+      "id": "RGL-019",
+      "scope": "web",
+      "title": "Reference creation web et zero fausse interactivite",
+      "rule": "Appliquer Franck2040/regles-creation-web, theme clair par defaut, navigation previsible, responsive 390px et test reel de chaque clic.",
+      "canonical": "rules/07-design-transversal-web-visuels-flyers.md"
+    },
+    {
+      "id": "RGL-020",
+      "scope": "graphisme",
+      "title": "Flyers, bannières, Safe Zones et HD 2x",
+      "rule": "Iterer en HTML/PNG @2x avant Canva, verifier Safe Zones desktop/mobile, un sujet focal plus haut que l appui, controle nettete a 100 pourcent.",
+      "canonical": "rules/07-design-transversal-web-visuels-flyers.md"
     }
   ]
 }

@@ -106,6 +106,7 @@ def audit_repository() -> int:
         "rules/04-protocole-notion-mcp-browser-et-qa.md",
         "rules/05-vente-visuels-et-livraison.md",
         "rules/06-auto-correction-et-evolution.md",
+        "rules/07-design-transversal-web-visuels-flyers.md",
         "rules/rules.json",
         "blueprints/modeles-prets.md",
         "assets/cockpit-sidebar.svg",
