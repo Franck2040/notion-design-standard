@@ -15,8 +15,8 @@ Cloner ou copier ce dossier dans votre répertoire de skills (`skills/notion-des
 Fournir l'URL de ce dépôt et coller cette consigne :
 
 ```text
-Lis SKILL.md et AGENTS.md dans Franck2040/notion-design-standard, puis suis rules/01 à rules/04 et blueprints/modeles-prets.md.
-Conçois un espace Notion utile et calme : sidebar compacte avec Actions rapides et Sections, aucune page inutile, noms simples, source unique de vérité, zéro scroll infini, zéro emoji (vraies icônes natives uniquement), zéro tiret cadratin, données de démo crédibles et plan de test réel.
+Lis SKILL.md et AGENTS.md dans Franck2040/notion-design-standard, puis applique rules/01 à rules/06 et blueprints/modeles-prets.md.
+Suggère l'architecture la plus adaptée à mon besoin (par défaut Cockpit avec sidebar compacte et Actions rapides, ou format plus simple si préférable), sans aucune page inutile, noms simples, source unique de vérité, zéro scroll infini, zéro emoji (vraies icônes natives uniquement), zéro tiret cadratin, auto-correction avant de répondre et test réel.
 ```
 
 ## Contenu du dépôt (lecture rapide et progressive)
@@ -30,6 +30,7 @@ Conçois un espace Notion utile et calme : sidebar compacte avec Actions rapides
 | [rules/03-design-icones-textes-et-visuels.md](rules/03-design-icones-textes-et-visuels.md) | Esthétique SaaS calme : palette, table des icônes natives, zéro emoji, zéro tiret cadratin, micro-copy courte, cartes Galerie `16:9` |
 | [rules/04-protocole-notion-mcp-browser-et-qa.md](rules/04-protocole-notion-mcp-browser-et-qa.md) | Exécution technique : ordre API/MCP puis Navigateur (`app.notion.com`), pièges destructifs, limites natives et recette QA |
 | [rules/05-vente-visuels-et-livraison.md](rules/05-vente-visuels-et-livraison.md) | Commercialisation : captures HD pleine page, tutoriels situés, contrôle netteté et test d'achat sans débit |
+| [rules/06-auto-correction-et-evolution.md](rules/06-auto-correction-et-evolution.md) | Auto-élagage avant livraison, protocole d'amélioration continue après correction utilisateur et règle anti-entêtement |
 | [blueprints/modeles-prets.md](blueprints/modeles-prets.md) | 3 plans de montage concrets prêts à adapter (Studio Freelance, Organisation Personnelle, Base Connaissances) |
 | [rules/rules.json](rules/rules.json) | Registre structuré des règles (`RGL-001` à `RGL-015`) |
 | [scripts/check_standard.py](scripts/check_standard.py) | Script d'audit automatique (liens, SVG, secrets, zéro emoji, zéro tiret cadratin) |

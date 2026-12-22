@@ -32,8 +32,8 @@
     {
       "id": "RGL-005",
       "scope": "layout",
-      "title": "Patron Cockpit et Sidebar",
-      "rule": "Accueil pleine largeur en 2 colonnes : Sidebar compacte a gauche (Actions rapides + Sections en Apercu centre) et travail actif a droite sans grande banniere.",
+      "title": "Cockpit et Sidebar suggeres par defaut et adaptables",
+      "rule": "Suggere l accueil pleine largeur en 2 colonnes (Sidebar compacte a gauche + travail actif a droite) comme option par defaut la plus claire, tout en adaptant vers une vue 1 colonne minimaliste ou Wiki si l utilisateur le prefere.",
       "canonical": "rules/02-cockpit-sidebar-et-scroll.md"
     },
     {
@@ -105,6 +105,20 @@
       "title": "Livraison commerciale situee et verifiee",
       "rule": "Fournir version prete a l emploi, demo, captures natives pleine page, guide situe et test d achat sans debit avant publication.",
       "canonical": "rules/05-vente-visuels-et-livraison.md"
+    },
+    {
+      "id": "RGL-016",
+      "scope": "amelioration",
+      "title": "Auto-elagage avant livraison",
+      "rule": "Avant de livrer, l IA controle et supprime d elle-meme toute page en trop, nom complique, scroll inutile, emoji ou tiret cadratin sans attendre de correction humaine.",
+      "canonical": "rules/06-auto-correction-et-evolution.md"
+    },
+    {
+      "id": "RGL-017",
+      "scope": "amelioration",
+      "title": "Apprentissage continu sans donnee privee",
+      "rule": "Apres toute correction utilisateur recurrente, generaliser la correction partout et proposer l ajout de la regle dans le standard public sans information privee.",
+      "canonical": "rules/06-auto-correction-et-evolution.md"
     }
   ]
 }

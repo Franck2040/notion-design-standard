@@ -1,8 +1,19 @@
-# 02 : Patron officiel Cockpit, Sidebar et zéro scroll infini
+# 02 : Cockpit, Sidebar recommandée, alternatives et zéro scroll infini
 
-Ce document fixe la structure d'écran la plus efficace dans Notion pour combiner **vitesse de travail**, **calme visuel** et **absence de défilement pénible**.
+Ce document décrit l'architecture **recommandée par défaut** (`Cockpit + Sidebar`) et comment l'adapter si un utilisateur préfère une autre organisation tout en gardant la même clarté.
 
-## 1. Patron maître de la page d'accueil (`Cockpit`)
+## 1. Pourquoi suggérer le Cockpit + Sidebar (et quand proposer autre chose)
+
+- **Pourquoi le recommander par défaut** : dans la majorité des espaces personnels ou freelances, un menu gauche stable (`Actions rapides` + `Sections` en `Aperçu centré`) évite de se perdre entre 15 pages, garde les créations à 1 clic et laisse 75 % de la largeur aux vraies données.
+- **Quand proposer une alternative** : ne jamais imposer le format dashboard par dogme. Si l'utilisateur veut uniquement une vue ultra épurée sur téléphone ou un wiki documentaire simple, expliquer les options et choisir la structure la plus légère :
+
+| Organisation | Idéal pour qui | Structure recommandée |
+| :--- | :--- | :--- |
+| **Cockpit + Sidebar (défaut suggéré)** | Activité multi-modules (tâches, projets, clients, finances, notes) | 2 colonnes (23 % sidebar / 77 % vues actives) + sous-pages pleine largeur |
+| **Vue Liste Minimaliste (1 colonne)** | Usage mono-tâche rapide ou priorité 100 % mobile | Barre compacte de `/button` en haut + une vue à onglets sans colonnes latérales |
+| **Wiki / Base unique à onglets** | Équipe documentaire ou base de connaissances pure | Une seule base principale filtrée par pôle/statut + barre d'ajout rapide en tête |
+
+## 2. Patron maître : Cockpit 2 colonnes avec Sidebar (`~23 %` / `~77 %`)
 
 Diviser la page d'accueil (`Pleine largeur / Full width` activée) en **2 colonnes asymétriques** :
 - **Colonne gauche (~22 à 25 %) : La Sidebar**
