@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <title>Comparatif anti-patterns vs standard Notion pro</title>
+  <desc>Comparaison visuelle entre un mauvais espace Notion rempli de liens inutiles, emojis, tirets cadratins et scroll infini, et le standard propre avec sidebar, source unique, icones natives et sous-pages pleine largeur.</desc>
+
+  <rect width="1200" height="540" rx="20" fill="#F4F5F4" />
+
+  <!-- Left: Bad -->
+  <rect x="28" y="28" width="554" height="484" rx="16" fill="#FFFFFF" stroke="#E4B4B4" stroke-width="2" />
+  <rect x="48" y="48" width="180" height="28" rx="14" fill="#FDECEC" />
+  <text x="138" y="67" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#9B1C1C">A BANNIRE (Design IA mou)</text>
+
+  <text x="52" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">1. Trop de pages vides et noms compliques</text>
+  <text x="52" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Matrices, sous-dossiers caches sur 4 niveaux, liens en double.</text>
+
+  <text x="52" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">2. Emojis, tirets cadratins et sapin de Noel</text>
+  <text x="52" y="204" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Emojis partout devant les titres, 6 couleurs fluo, tirets longs.</text>
+
+  <text x="52" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">3. Scroll infini horizontal et vertical</text>
+  <text x="52" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Kanbans a 6 colonnes, 40 taches terminees visibles sur l accueil.</text>
+
+  <text x="52" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">4. Mentions avec fleche et callouts gris</text>
+  <text x="52" y="344" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Faux boutons de navigation, sous-pages ecrasees par la sidebar.</text>
+
+  <text x="52" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">5. Promesses non testees</text>
+  <text x="52" y="414" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Boutons jamais cliques, vues cassees apres edition API MCP.</text>
+
+  <!-- Right: Good -->
+  <rect x="618" y="28" width="554" height="484" rx="16" fill="#FFFFFF" stroke="#9AD02E" stroke-width="2" />
+  <rect x="638" y="48" width="210" height="28" rx="14" fill="#EBF4EE" />
+  <text x="743" y="67" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#286D49">STANDARD NOTION PRO (v2.0)</text>
+
+  <text x="642" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">1. Source unique et noms courts</text>
+  <text x="642" y="134" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Taches, Projets, Clients, Finances : chaque page sert chaque semaine.</text>
+
+  <text x="642" y="180" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">2. Icones natives et palette monochrome</text>
+  <text x="642" y="204" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Zero emoji, zero tiret cadratin, cartes 16:9 propres sans texte inutile.</text>
+
+  <text x="642" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">3. Onglets et Galeries groupees</text>
+  <text x="642" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">LOAD LIMIT court, GROUP BY + HIDE EMPTY, actifs en haut seulement.</text>
+
+  <text x="642" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">4. Sidebar /button et Apercu centre</text>
+  <text x="642" y="344" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Navigation pop-up calme sur Cockpit, sous-pages 100 % pleine largeur.</text>
+
+  <text x="642" y="390" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">5. Protocole MCP -> Browser + QA reelle</text>
+  <text x="642" y="414" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#474C42">Verifie sur compte gratuit vierge, 1440px, 390px et captures inspectees.</text>
+</svg>

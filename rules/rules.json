@@ -1,0 +1,110 @@
+{
+  "schema_version": 2,
+  "rules": [
+    {
+      "id": "RGL-001",
+      "scope": "organisation",
+      "title": "Zero page inutile",
+      "rule": "Chaque page doit servir au moins une fois par semaine avec des donnees vivantes et une decision claire.",
+      "canonical": "rules/01-organisation-et-utilite.md"
+    },
+    {
+      "id": "RGL-002",
+      "scope": "organisation",
+      "title": "Noms simples et directs",
+      "rule": "Utiliser des titres courts du quotidien (Taches, Projets, Clients, Finances, Notes) et bannir le jargon abstrait.",
+      "canonical": "rules/01-organisation-et-utilite.md"
+    },
+    {
+      "id": "RGL-003",
+      "scope": "architecture",
+      "title": "Source unique de verite",
+      "rule": "Une donnee vit dans une seule base maitre rangee en Archive et Sources ; les ecrans utilisent uniquement des vues liees filtrees.",
+      "canonical": "rules/01-organisation-et-utilite.md"
+    },
+    {
+      "id": "RGL-004",
+      "scope": "securite",
+      "title": "Un filtre n est pas une permission",
+      "rule": "Tout portail client ou invite externe doit etre une page autonome isolee des finances internes et des autres dossiers.",
+      "canonical": "rules/01-organisation-et-utilite.md"
+    },
+    {
+      "id": "RGL-005",
+      "scope": "layout",
+      "title": "Patron Cockpit et Sidebar",
+      "rule": "Accueil pleine largeur en 2 colonnes : Sidebar compacte a gauche (Actions rapides + Sections en Apercu centre) et travail actif a droite sans grande banniere.",
+      "canonical": "rules/02-cockpit-sidebar-et-scroll.md"
+    },
+    {
+      "id": "RGL-006",
+      "scope": "layout",
+      "title": "Zero scroll infini",
+      "rule": "Limiter les vues d accueil (LOAD LIMIT <= 10), utiliser des onglets, separer Actifs en haut et Termines en bas, preferer les Galeries groupees (GROUP BY + HIDE EMPTY) et calibrer les largeurs a 1440px.",
+      "canonical": "rules/02-cockpit-sidebar-et-scroll.md"
+    },
+    {
+      "id": "RGL-007",
+      "scope": "layout",
+      "title": "Sous-pages en 100 pourcent pleine largeur",
+      "rule": "Ne jamais dupliquer la sidebar sur les sous-pages ; placer une barre compacte 2 colonnes (Retour a l accueil + Nouveau) et laisser toute la largeur aux tableaux.",
+      "canonical": "rules/02-cockpit-sidebar-et-scroll.md"
+    },
+    {
+      "id": "RGL-008",
+      "scope": "navigation",
+      "title": "Zero fleche de mention dans la navigation",
+      "rule": "Utiliser de vrais blocs /button ou sous-pages directes, jamais des mentions @Page en serie dans les menus.",
+      "canonical": "rules/02-cockpit-sidebar-et-scroll.md"
+    },
+    {
+      "id": "RGL-009",
+      "scope": "design",
+      "title": "Zero emoji et icones natives obligatoires",
+      "rule": "Remplacer tout emoji de titre, bouton ou menu par une icone native Notion monochrome avec une seule couleur d accent principale.",
+      "canonical": "rules/03-design-icones-textes-et-visuels.md"
+    },
+    {
+      "id": "RGL-010",
+      "scope": "copy",
+      "title": "Zero tiret cadratin ni micro-copy longue",
+      "rule": "Interdiction stricte du tiret cadratin et demi-cadratin ; phrases ultra courtes ou libelles d action nets de 2 a 4 mots.",
+      "canonical": "rules/03-design-icones-textes-et-visuels.md"
+    },
+    {
+      "id": "RGL-011",
+      "scope": "visuels",
+      "title": "Cartes Galerie 16:9 propres",
+      "rule": "Visuels uniformes sur fond uni clair #F4F5F4, sans texte incruste dans l image, sans personnage stickman et sans carte vide.",
+      "canonical": "rules/03-design-icones-textes-et-visuels.md"
+    },
+    {
+      "id": "RGL-012",
+      "scope": "technique",
+      "title": "Ordre MCP puis Navigateur",
+      "rule": "Construire structure, relations, formules et donnees via API/MCP puis regler vues et /button dans app.notion.com sans jamais re-editer <database> par MCP ensuite.",
+      "canonical": "rules/04-protocole-notion-mcp-browser-et-qa.md"
+    },
+    {
+      "id": "RGL-013",
+      "scope": "technique",
+      "title": "Honnetete sur les limites natives",
+      "rule": "Orienter vers Notion Calendar pour toute grille horaire 8 colonnes et ne jamais promettre de recoloration globale ou bascule de theme par bouton natif.",
+      "canonical": "rules/04-protocole-notion-mcp-browser-et-qa.md"
+    },
+    {
+      "id": "RGL-014",
+      "scope": "qa",
+      "title": "Recette visuelle et duplication vierge",
+      "rule": "Inspecter les captures desktop 1440px et mobile 390px, cliquer chaque /button et tester la duplication sur un compte gratuit vierge.",
+      "canonical": "rules/04-protocole-notion-mcp-browser-et-qa.md"
+    },
+    {
+      "id": "RGL-015",
+      "scope": "vente",
+      "title": "Livraison commerciale situee et verifiee",
+      "rule": "Fournir version prete a l emploi, demo, captures natives pleine page, guide situe et test d achat sans debit avant publication.",
+      "canonical": "rules/05-vente-visuels-et-livraison.md"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  <title>Patron officiel Cockpit et Sidebar Notion Pro</title>
+  <desc>Schema architectural montrant une page d accueil Notion en pleine largeur divisee en sidebar gauche de 23 pourcent avec actions rapides et sections en apercu centre, et une zone principale droite de 77 pourcent sans scroll infini.</desc>
+
+  <rect width="1200" height="680" rx="20" fill="#F4F5F4" />
+  <rect x="28" y="28" width="1144" height="624" rx="16" fill="#FFFFFF" stroke="#D9DDD8" stroke-width="2" />
+
+  <!-- Top Notion bar mockup -->
+  <rect x="28" y="28" width="1144" height="48" rx="16" fill="#FAFAF8" />
+  <line x1="28" y1="76" x2="1172" y2="76" stroke="#E5E7E3" stroke-width="1.5" />
+  <circle cx="58" cy="52" r="8" fill="#286D49" />
+  <text x="78" y="57" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1A2018">Cockpit Principal (Pleine largeur · zero grande banniere)</text>
+  <rect x="978" y="40" width="170" height="24" rx="12" fill="#EBF4EE" />
+  <text x="1063" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#286D49">1440px · Zero scroll infini</text>
+
+  <!-- Left Sidebar (23%) -->
+  <rect x="48" y="96" width="254" height="534" rx="12" fill="#F7F8F6" stroke="#E1E5DF" stroke-width="1.5" />
+  <text x="66" y="122" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#286D49">SIDEBAR (~23 %)</text>
+
+  <text x="66" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#5A6258">ACTIONS RAPIDES (/button)</text>
+  <rect x="66" y="162" width="218" height="32" rx="8" fill="#286D49" />
+  <text x="84" y="183" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">+ Nouvelle tache</text>
+  <rect x="66" y="202" width="218" height="32" rx="8" fill="#FFFFFF" stroke="#D3D8D0" stroke-width="1.5" />
+  <text x="84" y="223" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1A2018">+ Nouveau projet</text>
+  <rect x="66" y="242" width="218" height="32" rx="8" fill="#FFFFFF" stroke="#D3D8D0" stroke-width="1.5" />
+  <text x="84" y="263" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1A2018">+ Note rapide</text>
+
+  <line x1="66" y1="292" x2="284" y2="292" stroke="#E1E5DF" stroke-width="1" />
+  <text x="66" y="314" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#5A6258">SECTIONS (Apercu centre)</text>
+
+  <rect x="66" y="326" width="218" height="30" rx="7" fill="#FFFFFF" stroke="#E1E5DF" stroke-width="1" />
+  <text x="84" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1A2018">Taches</text>
+  <rect x="66" y="362" width="218" height="30" rx="7" fill="#FFFFFF" stroke="#E1E5DF" stroke-width="1" />
+  <text x="84" y="382" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1A2018">Projets</text>
+  <rect x="66" y="398" width="218" height="30" rx="7" fill="#FFFFFF" stroke="#E1E5DF" stroke-width="1" />
+  <text x="84" y="418" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1A2018">Clients</text>
+  <rect x="66" y="434" width="218" height="30" rx="7" fill="#FFFFFF" stroke="#E1E5DF" stroke-width="1" />
+  <text x="84" y="454" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1A2018">Finances</text>
+  <rect x="66" y="470" width="218" height="30" rx="7" fill="#FFFFFF" stroke="#E1E5DF" stroke-width="1" />
+  <text x="84" y="490" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="500" fill="#1A2018">Ressources</text>
+
+  <line x1="66" y1="518" x2="284" y2="518" stroke="#E1E5DF" stroke-width="1" />
+  <text x="66" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#5A6258">REGLES SIDEBAR</text>
+  <text x="66" y="562" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Zero emoji · Zero fleche @Page</text>
+  <text x="66" y="580" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">1 seule couleur d accent monochrome</text>
+  <text x="66" y="598" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Sous-pages 100 % pleine largeur</text>
+
+  <!-- Right Main Work Zone (77%) -->
+  <text x="326" y="116" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#286D49">ZONE PRINCIPALE (~77 % · VUES LIEES A SOURCE UNIQUE)</text>
+
+  <!-- Block 1: Tasks -->
+  <rect x="326" y="130" width="822" height="196" rx="12" fill="#FFFFFF" stroke="#DFE3DD" stroke-width="1.5" />
+  <text x="348" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">Taches prioritaires</text>
+  <rect x="348" y="170" width="94" height="24" rx="12" fill="#286D49" />
+  <text x="395" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Aujourd hui</text>
+  <rect x="450" y="170" width="110" height="24" rx="12" fill="#F4F5F4" />
+  <text x="505" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Cette semaine</text>
+  <rect x="568" y="170" width="88" height="24" rx="12" fill="#F4F5F4" />
+  <text x="612" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Par projet</text>
+  <rect x="664" y="170" width="86" height="24" rx="12" fill="#F4F5F4" />
+  <text x="707" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Calendrier</text>
+  <rect x="758" y="170" width="88" height="24" rx="12" fill="#F4F5F4" />
+  <text x="802" y="186" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Terminees</text>
+
+  <rect x="348" y="208" width="778" height="30" rx="6" fill="#FAFAF8" />
+  <text x="364" y="227" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1A2018">Envoyer la V2 maquette client · En cours · Aujourd hui</text>
+  <rect x="348" y="244" width="778" height="30" rx="6" fill="#FAFAF8" />
+  <text x="364" y="263" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1A2018">Relancer facture en attente · Urgence · Demain</text>
+  <text x="348" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#5A6258">Regle : LOAD LIMIT a 8 lignes actives, aucun backlog infini sur l accueil</text>
+
+  <!-- Block 2: Projects Gallery -->
+  <rect x="326" y="344" width="822" height="218" rx="12" fill="#FFFFFF" stroke="#DFE3DD" stroke-width="1.5" />
+  <text x="348" y="372" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1A2018">Projets actifs</text>
+  <rect x="348" y="384" width="114" height="24" rx="12" fill="#286D49" />
+  <text x="405" y="400" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Galerie actifs</text>
+  <rect x="470" y="384" width="118" height="24" rx="12" fill="#F4F5F4" />
+  <text x="529" y="400" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Planning Gantt</text>
+  <rect x="596" y="384" width="88" height="24" rx="12" fill="#F4F5F4" />
+  <text x="640" y="400" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Termines</text>
+
+  <rect x="348" y="422" width="246" height="122" rx="10" fill="#F4F5F4" stroke="#E1E5DF" stroke-width="1" />
+  <rect x="348" y="422" width="246" height="62" rx="10" fill="#EBF4EE" />
+  <text x="364" y="506" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1A2018">Identite visuelle studio</text>
+  <text x="364" y="526" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">En cours · Tour V2</text>
+
+  <rect x="614" y="422" width="246" height="122" rx="10" fill="#F4F5F4" stroke="#E1E5DF" stroke-width="1" />
+  <rect x="614" y="422" width="246" height="62" rx="10" fill="#EBF4EE" />
+  <text x="630" y="506" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1A2018">Packaging gamme bio</text>
+  <text x="630" y="526" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Validation · Tour V1</text>
+
+  <rect x="880" y="422" width="246" height="122" rx="10" fill="#F4F5F4" stroke="#E1E5DF" stroke-width="1" />
+  <rect x="880" y="422" width="246" height="62" rx="10" fill="#EBF4EE" />
+  <text x="896" y="506" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1A2018">Refonte charte web</text>
+  <text x="896" y="526" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#474C42">Cadrage · Demain</text>
+
+  <!-- Bottom Archive Toggle -->
+  <rect x="326" y="578" width="822" height="44" rx="10" fill="#FAFAF8" stroke="#E1E5DF" stroke-width="1" />
+  <text x="348" y="605" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5A6258">&gt; Archives et Sources (Bases maitre uniques et sous-pages en pleine largeur)</text>
+</svg>
